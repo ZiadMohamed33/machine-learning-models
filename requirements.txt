@@ -1,4 +1,6 @@
 jupyter
 matplotlib
+numpy
+opencv-python
 pandas
 scikit-learn>=1.2
